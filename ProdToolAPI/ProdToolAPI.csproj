@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.4" />
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="7.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="ProductivityToolAppService">
+      <HintPath>..\..\ProductivityToolNC\ProductivityToolCLAVERIA\bin\Debug\net8.0\ProductivityToolAppService.dll</HintPath>
+    </Reference>
+    <Reference Include="ProductivityToolDataServices">
+      <HintPath>..\..\ProductivityToolNC\ProductivityToolCLAVERIA\bin\Debug\net8.0\ProductivityToolDataServices.dll</HintPath>
+    </Reference>
+    <Reference Include="ProductivityToolModels">
+      <HintPath>..\..\ProductivityToolNC\ProductivityToolCLAVERIA\bin\Debug\net8.0\ProductivityToolModels.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
